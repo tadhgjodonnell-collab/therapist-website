@@ -55,4 +55,4 @@ Ring the main number and ask "who looks after the website?" It is usually one of
 * Never invent anything on their site: fees, HIQA results, staff names, reviews. Ask, or leave it out.
 * Only real testimonials, with permission.
 * Everyone who says "no thanks" or "remove me" goes on the do not contact list in `leads.csv` (status column) and is never emailed again.
-* Before any email is sent, I check Gmail for any earlier contact with that address. If there was one, I tell you instead of sending.
+* Before any email is sent, I check Gmail, the Resend sent history and the Resend suppression list for any earlier contact with that address. If there was one, I tell you instead of sending.

@@ -53,7 +53,7 @@ Income = what one client is likely worth in the first year. Speed = time to firs
 1. **Today (10 minutes):** remove the "Waiting for testimonial, Nora Tiernan" placeholder from your own site. It is live right now. I can do this for you with a preview first (see `my-site/README.md`).
 2. **Monday:** WhatsApp your 10 existing clients with the care plan message in `niches/existing-clients/NOTES.md`. Goal: 3 yeses.
 3. **Monday:** read `niches/nursing-homes/audit-report.md`. Pick the 12 Tier A homes.
-4. **Tuesday:** approve the first nursing home emails in `niches/nursing-homes/outreach/email-drafts.md`. Once you say yes, I send them from tadhgodonnellweb@gmail.com, a few per day, never twice to the same address.
+4. **Tuesday:** approve the first nursing home emails in `niches/nursing-homes/outreach/email-drafts.md`. Once you say yes, I send them through Resend with replies going to tadhgodonnellweb@gmail.com, a few per day, never twice to the same address (I check both Gmail and Resend history and the Resend suppression list first).
 5. **Thursday:** phone the homes you emailed on Tuesday (script in `niches/nursing-homes/outreach/whatsapp-and-phone-scripts.md`). Phone plus email gets far more replies than email alone.
 6. **Every evening:** one short lesson from `lessons/`.
 
