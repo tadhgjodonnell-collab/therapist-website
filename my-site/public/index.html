@@ -1,0 +1,732 @@
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style rel="stylesheet" type="text/css">@charset "utf-8";
+
+:root { --cream: #fbf6ee; --cream2: #f6eee1; --peach: #f3e1d3; --green: #2f4a3a; --green2: #3b5a47; --terra: #c0674d; --terra2: #d9795a; --salmon: #ee9d7d; --gold: #d9a441; --ink: #262822; --muted: #5d5f55; --serif: 'Newsreader',Georgia,serif; --sans: 'Inter',system-ui,sans-serif; --script: 'Caveat',cursive; }
+
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+
+html { scroll-behavior: smooth; }
+
+body { font-family: var(--serif); color: var(--ink); background: var(--cream); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+
+img { max-width: 100%; display: block; }
+
+a { color: inherit; text-decoration: none; }
+
+.wrap { max-width: 1240px; margin: 0px auto; padding: 0px 32px; }
+
+.eyebrow { font-family: var(--sans); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--terra); font-weight: 500; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -0.01em; line-height: 1.08; color: rgb(31, 42, 34); }
+
+.btn { font-family: var(--sans); font-size: 14px; font-weight: 500; display: inline-flex; align-items: center; gap: 8px; padding: 13px 24px; border-radius: 999px; border: 1.5px solid transparent; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s, background 0.2s; }
+
+.btn:hover { transform: translateY(-2px); box-shadow: rgba(47, 74, 58, 0.18) 0px 8px 20px; }
+
+.btn-green { background: var(--green); color: rgb(255, 255, 255); }
+
+.btn-line { border-color: var(--terra2); color: var(--terra); background: transparent; }
+
+.btn-salmon { background: var(--salmon); color: rgb(255, 255, 255); }
+
+.btn-sm { padding: 11px 20px; font-size: 13.5px; }
+
+header.nav { position: absolute; top: 0px; left: 0px; right: 0px; z-index: 20; }
+
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 78px; }
+
+.logo { display: flex; align-items: center; gap: 10px; font-size: 27px; font-weight: 500; color: rgb(31, 42, 34); }
+
+.logo svg { width: 38px; height: 38px; }
+
+.nav ul { display: flex; gap: 40px; list-style: none; font-family: var(--sans); font-size: 14px; color: rgb(51, 51, 51); }
+
+.nav ul a:hover { color: var(--terra); }
+
+.hero { position: relative; background: linear-gradient(100deg, rgb(251, 246, 238) 0%, rgb(251, 243, 232) 45%, rgb(244, 227, 207) 100%); overflow: hidden; padding: 128px 0px 56px; }
+
+.hero .wrap { display: grid; grid-template-columns: 1.02fr 1fr; gap: 20px; align-items: center; position: relative; }
+
+.hero h1 { font-size: clamp(40px, 5.3vw, 66px); margin: 16px 0px 22px; max-width: 620px; }
+
+.hero h1 em { font-style: normal; color: var(--terra); }
+
+.hero p.lead { font-size: 18.5px; color: rgb(74, 76, 67); max-width: 470px; line-height: 1.55; }
+
+.hero .ctas { display: flex; gap: 16px; margin: 34px 0px 40px; flex-wrap: wrap; }
+
+.pills { display: flex; gap: 30px; font-family: var(--sans); font-size: 12.5px; color: rgb(77, 79, 69); flex-wrap: wrap; }
+
+.pills span { display: flex; align-items: center; gap: 8px; }
+
+.pills svg { width: 20px; height: 20px; stroke: var(--green); fill: none; stroke-width: 1.6; }
+
+.stage { position: relative; height: 560px; }
+
+.stage-bg { position: absolute; inset: -40px -40px -56px -10px; background: url("https://images.unsplash.com/photo-1687021156909-74a333ed25fc?auto=format&fit=crop&w=1400&q=80") center center / cover; opacity: 0.55; mask-image: linear-gradient(90deg, transparent 0px, rgb(0, 0, 0) 38%); }
+
+.stage-glow { position: absolute; inset: 0px; background: radial-gradient(60% 55% at 55% 45%, rgba(255, 244, 226, 0.55), transparent 70%); }
+
+.screen { background: rgb(251, 246, 238); border-radius: 6px; overflow: hidden; width: 100%; height: 100%; display: flex; flex-direction: column; font-family: var(--serif); }
+
+.s-nav { height: 9%; min-height: 10px; display: flex; align-items: center; justify-content: space-between; padding: 0px 6%; background: rgb(255, 255, 255); border-bottom: 1px solid rgb(238, 227, 211); }
+
+.s-nav i { width: 16px; height: 5px; border-radius: 3px; background: var(--green); opacity: 0.7; }
+
+.s-nav span { font-family: var(--sans); font-size: 5px; letter-spacing: 0.08em; color: rgb(119, 119, 119); }
+
+.s-body { flex: 1 1 0%; display: grid; grid-template-columns: 1fr 1fr; min-height: 0px; }
+
+.s-text { padding: 10% 8%; display: flex; flex-direction: column; justify-content: center; gap: 5px; background: rgb(251, 244, 234); }
+
+.s-text .k { font-family: var(--sans); font-size: 4.5px; letter-spacing: 0.2em; color: var(--terra); text-transform: uppercase; }
+
+.s-text h4 { font-weight: 500; font-size: clamp(11px, 1.5vw, 19px); line-height: 1.05; color: rgb(34, 34, 34); }
+
+.s-text p { font-size: clamp(6px, 0.75vw, 9.5px); color: rgb(85, 85, 85); line-height: 1.3; }
+
+.s-text b { align-self: flex-start; font-family: var(--sans); font-weight: 500; font-size: clamp(5px, 0.6vw, 7.5px); padding: 4px 9px; border-radius: 999px; background: var(--green); color: rgb(255, 255, 255); }
+
+.s-text b.t { background: var(--terra); }
+
+.s-img { background-size: cover; background-position: center center; }
+
+.s-body.full { grid-template-columns: 1fr; }
+
+.s-body.full .s-img { display: none; }
+
+.laptop { position: absolute; filter: drop-shadow(rgba(60, 40, 20, 0.28) 0px 28px 34px); }
+
+.laptop .lid { background: rgb(22, 23, 26); border-radius: 10px 10px 4px 4px; padding: 2.4% 2.4% 2.8%; aspect-ratio: 16 / 10; }
+
+.laptop .base { height: 15px; margin: 0px -7%; background: linear-gradient(rgb(207, 207, 209), rgb(169, 169, 173)); border-radius: 0px 0px 18px 18px; position: relative; }
+
+.laptop .base::after { content: ""; position: absolute; left: 42%; right: 42%; top: 0px; height: 5px; background: rgb(141, 141, 146); border-radius: 0px 0px 8px 8px; }
+
+.tablet { position: absolute; background: rgb(23, 24, 27); border-radius: 12px; padding: 7px; box-shadow: rgba(60, 40, 20, 0.28) 0px 22px 40px; }
+
+.tablet .in { aspect-ratio: 4 / 3; border-radius: 6px; overflow: hidden; }
+
+.t1 { width: 300px; left: 6%; top: 6px; transform: rotate(-4deg); }
+
+.t2 { width: 285px; right: 0px; top: 34px; transform: rotate(4deg); }
+
+.l1 { width: 470px; left: 12%; bottom: 34px; }
+
+.books { position: absolute; right: -6px; bottom: 44px; width: 210px; z-index: 3; }
+
+.books div { font-family: var(--serif); letter-spacing: 0.14em; font-size: 9.5px; color: rgb(124, 117, 104); background: linear-gradient(90deg, rgb(235, 227, 213), rgb(245, 239, 229)); border-radius: 3px; padding: 12px 24px; margin-top: 3px; box-shadow: rgba(60, 40, 20, 0.2) 0px 5px 9px; }
+
+.books div:nth-child(2) { margin-left: 10px; }
+
+.books div:nth-child(3) { margin-left: -6px; }
+
+.mug { position: absolute; right: -8px; bottom: 134px; width: 86px; height: 98px; background: linear-gradient(90deg, rgb(239, 231, 218), rgb(253, 250, 243) 40%, rgb(232, 223, 208)); border-radius: 6px 6px 26px 26px; z-index: 4; box-shadow: rgba(60, 40, 20, 0.25) 0px 10px 18px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12.5px; line-height: 1.15; color: rgb(108, 100, 85); }
+
+.mug::after { content: ""; position: absolute; right: -18px; top: 22px; width: 24px; height: 42px; border-width: 6px 6px 6px 0px; border-style: solid solid solid none; border-color: rgb(239, 231, 218) rgb(239, 231, 218) rgb(239, 231, 218) currentcolor; border-image: none; border-radius: 0px 24px 24px 0px; }
+
+.testi { background: var(--cream); padding: 58px 0px 50px; position: relative; overflow: hidden; }
+
+.testi::before { content: ""; position: absolute; left: -120px; top: 130px; width: 260px; height: 300px; border-radius: 50%; background: rgb(241, 210, 192); opacity: 0.7; }
+
+.testi::after { content: ""; position: absolute; right: -90px; top: 70px; width: 230px; height: 230px; border-radius: 50%; background: rgb(242, 227, 194); opacity: 0.8; }
+
+.testi .wrap { position: relative; z-index: 1; }
+
+.testi-head { display: grid; grid-template-columns: 1fr 1.2fr; align-items: end; gap: 30px; margin-bottom: 28px; padding-left: 80px; }
+
+.testi-head .eyebrow { display: block; margin-bottom: 6px; color: rgb(161, 133, 106); }
+
+.testi h2 { font-size: clamp(34px, 3.6vw, 46px); }
+
+.testi-head p { font-size: 16px; color: rgb(77, 79, 69); }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+
+.card.pending q { font-style: italic; color: rgb(154, 149, 136); }
+
+.card.pending q::before, .card.pending q::after { content: ""; }
+
+.card { background: rgb(255, 255, 255); border-radius: 16px; padding: 30px 26px 22px; box-shadow: rgba(120, 90, 50, 0.09) 0px 6px 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
+
+.card q { quotes: none; font-size: 16.5px; line-height: 1.5; color: rgb(63, 65, 57); display: block; }
+
+.card q::before { content: "“"; }
+
+.card q::after { content: "”"; }
+
+.who strong { font-weight: 600; display: block; font-size: 16px; }
+
+.who span { font-family: var(--sans); font-size: 12.5px; color: var(--terra); display: block; margin: 2px 0px 6px; }
+
+.stars { color: var(--gold); letter-spacing: 3px; font-size: 14px; }
+
+.work { padding: 46px 0px 40px; background: var(--cream); }
+
+.work-head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 22px; }
+
+.work-head .eyebrow { display: block; margin-bottom: 6px; color: rgb(161, 133, 106); }
+
+.work h2 { font-size: clamp(32px, 3.4vw, 44px); }
+
+.work-head a { font-family: var(--sans); font-size: 14px; color: var(--terra); border-bottom: 1px solid var(--terra); padding-bottom: 2px; }
+
+.marquee { overflow-x: auto; }
+
+.marquee.js { overflow: hidden; mask-image: linear-gradient(90deg, transparent, rgb(0, 0, 0) 5%, rgb(0, 0, 0) 95%, transparent); }
+
+.work-grid { display: flex; gap: 18px; width: max-content; }
+
+.work-grid.loop { animation: 64s linear 0s infinite normal none running slide; }
+
+.marquee:hover .work-grid.loop { animation-play-state: paused; }
+
+.work-grid > a { flex: 0 0 auto; width: 300px; }
+
+@keyframes slide { 
+  100% { transform: translateX(calc(-50% - 9px)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .work-grid.loop { animation: auto ease 0s 1 normal none running none; }
+  .marquee.js { overflow-x: auto; }
+}
+
+.marquee.all { overflow: visible; mask-image: none; }
+
+.marquee.all .work-grid { width: auto; flex-wrap: wrap; animation: auto ease 0s 1 normal none running none; transform: none; row-gap: 28px; }
+
+.marquee.all .work-grid > a { width: calc(33.3333% - 12px); }
+
+.marquee.all .clone { display: none; }
+
+.w-pic { aspect-ratio: 1.18 / 1; border-radius: 10px; overflow: hidden; position: relative; display: flex; align-items: center; justify-content: center; background-size: cover; background-position: center center; }
+
+.w-pic::before { content: ""; position: absolute; inset: 0px; background: linear-gradient(rgba(251, 240, 226, 0.1), rgba(251, 240, 226, 0.1)); }
+
+.w-lap { position: relative; width: 84%; filter: drop-shadow(rgba(40, 30, 20, 0.3) 0px 12px 14px); transition: transform 0.3s; }
+
+.work-grid a:hover .w-lap { transform: translateY(-4px) scale(1.02); }
+
+.w-lap .lid { background: rgb(22, 23, 26); border-radius: 6px 6px 2px 2px; padding: 3.5%; aspect-ratio: 16 / 10; }
+
+.w-lap .base { height: 7px; margin: 0px -6%; background: linear-gradient(rgb(207, 207, 209), rgb(169, 169, 173)); border-radius: 0px 0px 10px 10px; }
+
+.w-lap .s-text { padding: 6%; gap: 3px; }
+
+.w-lap .s-text h4 { font-size: clamp(7px, 0.78vw, 11px); }
+
+.w-lap .s-text p { font-size: clamp(4px, 0.45vw, 6.5px); }
+
+.w-lap .s-text b { font-size: 4px; padding: 2px 6px; }
+
+.w-lap .s-nav i { width: 10px; height: 3px; }
+
+.p-right::before { content: ""; position: absolute; inset: 0px; border-radius: inherit; background: linear-gradient(90deg, rgba(251, 246, 238, 0.96) 0px, rgba(251, 246, 238, 0.85) 35%, rgba(251, 246, 238, 0) 68%); }
+
+.p-right { background-position: right center; }
+
+.p-right .script { z-index: 1; left: 12% !important; top: 22% !important; }
+
+.w-pic .soon { position: relative; background: rgba(255, 255, 255, 0.93); padding: 12px 18px; text-align: center; font-size: 12.5px; border-radius: 3px; line-height: 1.25; color: rgb(42, 44, 38); }
+
+.w-pic .soon small { display: block; font-family: var(--sans); font-size: 8px; color: rgb(119, 119, 119); margin-top: 2px; }
+
+.w-name { font-weight: 600; font-size: 16px; margin-top: 10px; }
+
+.w-link { font-family: var(--sans); font-size: 12.5px; color: var(--terra); overflow-wrap: anywhere; }
+
+.approach { background: var(--cream2); padding: 54px 0px; }
+
+.approach .wrap { display: grid; grid-template-columns: 0.9fr 2.1fr; gap: 36px; align-items: center; }
+
+.approach .eyebrow { display: block; margin-bottom: 10px; color: rgb(161, 133, 106); }
+
+.approach h2 { font-size: clamp(34px, 3.6vw, 46px); margin-bottom: 18px; }
+
+.approach .intro p { font-size: 15.5px; color: rgb(75, 77, 68); max-width: 360px; }
+
+.feat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+
+.feat figure .ph { aspect-ratio: 1.15 / 1; border-radius: 60px 60px 18px 18px; overflow: hidden; background-size: cover; background-position: center center; position: relative; margin-bottom: 14px; }
+
+.feat figure .ph.a { background-color: rgb(236, 194, 172); }
+
+.feat h3 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
+
+.feat p { font-size: 13.5px; color: rgb(91, 93, 83); line-height: 1.5; }
+
+.ph .phone { position: absolute; left: 50%; top: 8%; transform: translateX(-50%); width: 34%; aspect-ratio: 9 / 18; background: rgb(22, 23, 26); border-radius: 14px; padding: 4px; box-shadow: rgba(0, 0, 0, 0.25) 0px 10px 18px; }
+
+.ph .phone i { display: block; width: 100%; height: 100%; border-radius: 10px; background: url("https://images.unsplash.com/photo-1617173944883-6ffbd35d584d?auto=format&fit=crop&w=300&q=70") center center / cover rgb(251, 244, 234); }
+
+.ph .uicard { position: absolute; right: 8%; bottom: 14%; width: 58%; background: rgb(255, 255, 255); border-radius: 8px; padding: 9px 10px; box-shadow: rgba(0, 0, 0, 0.14) 0px 8px 16px; }
+
+.ph .uicard i { display: block; height: 5px; border-radius: 3px; background: rgb(231, 222, 208); margin: 5px 0px; }
+
+.ph .uicard i:first-child { width: 45%; background: var(--green); opacity: 0.6; }
+
+.pricing { background: var(--cream); position: relative; overflow: hidden; }
+
+.pricing .grid { display: grid; grid-template-columns: 0.95fr 1.4fr 1fr; align-items: stretch; min-height: 310px; }
+
+.p-left, .p-right { position: relative; background-size: cover; background-position: center center; min-height: 260px; }
+
+.p-left { border-radius: 0px 80px 80px 0px; margin: 24px 0px; }
+
+.p-right { border-radius: 80px 0px 0px 80px; margin: 24px 0px; }
+
+.script { font-family: var(--script); font-size: 26px; line-height: 1.1; color: rgb(255, 255, 255); position: absolute; text-shadow: rgba(0, 0, 0, 0.25) 0px 1px 6px; }
+
+.p-left .script { left: 26%; top: 12%; transform: rotate(-8deg); color: rgb(255, 255, 255); }
+
+.p-right .script { left: 20%; top: 20%; transform: rotate(-9deg); color: rgb(255, 255, 255); }
+
+.p-mid { padding: 38px 30px; display: flex; flex-direction: column; justify-content: center; }
+
+.p-mid .eyebrow { display: block; margin-bottom: 8px; color: rgb(161, 133, 106); }
+
+.p-mid h2 { font-size: clamp(30px, 3.3vw, 42px); margin-bottom: 10px; }
+
+.p-mid > p { font-size: 16px; color: rgb(75, 77, 68); margin-bottom: 18px; max-width: 440px; }
+
+.checks { list-style: none; display: grid; gap: 9px; font-family: var(--sans); font-size: 14px; color: rgb(68, 68, 68); margin-bottom: 6px; }
+
+.checks li { display: flex; align-items: center; gap: 11px; }
+
+.checks li::before { content: "✓"; width: 19px; height: 19px; border-radius: 50%; background: rgb(125, 154, 107); color: rgb(255, 255, 255); font-size: 11px; display: grid; place-items: center; flex: 0 0 auto; }
+
+.p-cta { display: flex; justify-content: flex-end; margin-top: -34px; }
+
+.about { background: var(--cream2); padding: 0px; overflow: hidden; }
+
+.about .grid { display: grid; grid-template-columns: 0.9fr 1.3fr 1.2fr 0.8fr; align-items: center; gap: 26px; min-height: 240px; }
+
+.portrait { height: 100%; min-height: 240px; position: relative; background: linear-gradient(135deg, rgb(203, 216, 192), rgb(230, 201, 180)); border-radius: 0px 140px 0px 0px; overflow: hidden; }
+
+.portrait img { width: 100%; height: 100%; object-fit: cover; position: absolute; inset: 0px; }
+
+.portrait .ph-initial { position: absolute; inset: 0px; display: grid; place-items: center; font-size: 90px; color: rgba(47, 74, 58, 0.55); }
+
+.about .eyebrow { display: block; margin-bottom: 6px; color: rgb(161, 133, 106); }
+
+.about h2 { font-size: clamp(34px, 3.6vw, 46px); margin-bottom: 12px; }
+
+.about p { font-size: 14.5px; color: rgb(75, 77, 68); line-height: 1.55; }
+
+.sign { font-family: "Homemade Apple", cursive; font-size: 22px; color: rgb(58, 58, 53); margin-top: 10px; transform: rotate(-4deg); display: inline-block; }
+
+.frame { justify-self: end; width: 170px; height: 200px; background: url("https://images.unsplash.com/photo-1592?auto=format") rgb(255, 253, 248); border: 7px solid rgb(139, 106, 76); box-shadow: rgba(60, 40, 20, 0.2) 0px 10px 20px; display: grid; place-items: center; text-align: center; font-family: var(--script); font-size: 20px; line-height: 1.1; color: rgb(138, 133, 118); padding: 12px; margin-right: 30px; }
+
+.frame { background-image: none; }
+
+.cta { position: relative; color: rgb(255, 255, 255); background: var(--green); overflow: hidden; }
+
+.cta .grid { display: grid; grid-template-columns: 1fr 1.7fr 1.2fr; align-items: center; min-height: 190px; }
+
+.cta-l, .cta-r { align-self: stretch; background-size: cover; background-position: center center; min-height: 190px; }
+
+.cta-l { mask-image: linear-gradient(90deg, rgb(0, 0, 0) 55%, transparent); }
+
+.cta-r { mask-image: linear-gradient(270deg, rgb(0, 0, 0) 50%, transparent); }
+
+.cta-m { text-align: center; padding: 26px 8px; }
+
+.cta .eyebrow { display: block; color: rgb(207, 220, 201); margin-bottom: 6px; font-size: 10px; }
+
+.cta h2 { color: rgb(255, 255, 255); font-size: clamp(34px, 4vw, 50px); margin-bottom: 10px; }
+
+.cta p { font-size: 15px; color: rgb(229, 236, 223); max-width: 470px; margin: 0px auto 16px; }
+
+.cta-r { position: relative; }
+
+.cta-r .list { position: absolute; left: 18%; top: 50%; transform: translateY(-50%); font-family: var(--script); font-size: 20px; line-height: 1.5; color: rgb(255, 255, 255); text-shadow: rgba(0, 0, 0, 0.35) 0px 1px 6px; }
+
+footer { background: rgb(35, 56, 41); color: rgb(205, 217, 200); font-family: var(--sans); font-size: 12.5px; padding: 18px 0px; text-align: center; }
+
+footer a { color: rgb(255, 255, 255); border-bottom: 1px solid rgba(255, 255, 255, 0.4); }
+
+@media (max-width: 1100px) {
+  .hero .wrap { grid-template-columns: 1fr; }
+  .stage { height: 520px; max-width: 620px; margin: 10px auto 0px; width: 100%; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .approach .wrap { grid-template-columns: 1fr; }
+  .feat { grid-template-columns: repeat(2, 1fr); }
+  .about .grid { grid-template-columns: 1fr 1fr; }
+  .portrait { border-radius: 0px 120px 0px 0px; grid-row: span 2; }
+  .frame { display: none; }
+  .testi-head { padding-left: 0px; grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .wrap { padding: 0px 20px; }
+  .nav ul { display: none; }
+  .nav .btn { padding: 10px 16px; font-size: 12.5px; }
+  .logo { font-size: 21px; }
+  .logo svg { width: 30px; height: 30px; }
+  .hero { padding-top: 104px; }
+  .stage { height: 430px; }
+  .t1 { width: 190px; left: 0px; }
+  .t2 { width: 180px; }
+  .l1 { width: 310px; left: 4%; }
+  .books, .mug { display: none; }
+  .cards, .feat { grid-template-columns: 1fr; }
+  .work-grid > a { width: 240px; }
+  .marquee.all .work-grid > a { width: calc(50% - 9px); }
+  .pricing .grid { grid-template-columns: 1fr; }
+  .p-left, .p-right { border-radius: 40px; margin: 14px 0px; min-height: 200px; }
+  .p-cta { margin-top: 12px; justify-content: flex-start; }
+  .about .grid { grid-template-columns: 1fr; padding-bottom: 30px; }
+  .portrait { min-height: 260px; border-radius: 0px 0px 120px; }
+  .cta .grid { grid-template-columns: 1fr; }
+  .cta-l, .cta-r { min-height: 110px; }
+  .cta-r .list { left: 50%; transform: translate(-50%, -50%); white-space: nowrap; }
+  .pills { gap: 16px; }
+}</style>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Therapists Websites | Beautiful websites for therapists</title>
+<meta name="description" content="Beautiful, modern websites for counsellors and psychotherapists. Reasonable cost with payment plans available. Independent web designer Tadhg.">
+<link rel="canonical" href="https://therapistswebsites.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#fbf6ee">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Therapists Websites">
+<meta property="og:title" content="Therapists Websites | Beautiful websites for therapists">
+<meta property="og:url" content="https://therapistswebsites.com/">
+<meta property="og:description" content="Beautiful, modern websites for counsellors and psychotherapists. Reasonable cost with payment plans available. Independent web designer Tadhg.">
+<meta property="og:locale" content="en_IE">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Therapists Websites | Beautiful websites for therapists">
+<meta name="twitter:description" content="Beautiful, modern websites for counsellors and psychotherapists. Reasonable cost with payment plans available. Independent web designer Tadhg.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://therapistswebsites.com/#website","url":"https://therapistswebsites.com/","name":"Therapists Websites","inLanguage":"en-IE"},{"@type":"ProfessionalService","@id":"https://therapistswebsites.com/#business","name":"Therapists Websites","url":"https://therapistswebsites.com/","email":"tadhgodonnellweb@gmail.com","description":"Beautiful, modern websites for counsellors and psychotherapists. Independent web designer Tadhg.","areaServed":{"@type":"Country","name":"Ireland"},"serviceType":"Web design for therapists and counsellors"}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Homemade+Apple&amp;display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="https://therapistswebsites.com/#top" aria-label="Therapists Websites home">
+      <svg viewBox="0 0 48 48" fill="none" stroke="#3b5a47" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38C8 22 18 8 36 8c1 17-8 30-24 30"></path><path d="M10 38C18 28 24 22 31 15"></path><path d="M20 25c0-5 2-8 6-11M17 31c4 0 8-1 11-4"></path></svg>
+      Therapists Websites
+    </a>
+    <ul>
+      <li><a href="https://therapistswebsites.com/#work">Work</a></li>
+      <li><a href="https://therapistswebsites.com/#about">About</a></li>
+      <li><a href="https://therapistswebsites.com/#process">Process</a></li>
+      <li><a href="https://therapistswebsites.com/#pricing">Pricing</a></li>
+      <li><a href="https://therapistswebsites.com/#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-green btn-sm" href="mailto:tadhgodonnellweb@gmail.com">Let’s work together &nbsp;→</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Websites for a more meaningful world</span>
+      <h1>Beautiful websites for therapists who want to feel <em>professional, modern and trusted.</em></h1>
+      <p class="lead">I’m Tadhg, an independent web designer who builds thoughtful, modern websites for counsellors and psychotherapists — so you can attract the right clients and feel proud of your online presence.</p>
+      <div class="ctas">
+        <a class="btn btn-green" href="https://therapistswebsites.com/#work">View my work &nbsp;→</a>
+        <a class="btn btn-line" href="mailto:tadhgodonnellweb@gmail.com">Start your website</a>
+      </div>
+      <div class="pills">
+        <span><svg viewBox="0 0 24 24"><path d="M5 20C4 11 9 4 19 4c1 9-4 15-12 15"></path><path d="M5 20c4-5 7-8 10-12"></path></svg>Thoughtful design</span>
+        <span><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.400-7 10-7 10z"></path></svg>For a healthier world</span>
+        <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 20c0-4 3-6 7-6s7 2 7 6z"></path></svg>Trusted by therapists</span>
+      </div>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="stage-bg"></div><div class="stage-glow"></div>
+      <div class="tablet t1"><div class="in"><div class="screen">
+        <div class="s-nav"><i></i><span>HOME &nbsp; ABOUT &nbsp; SERVICES</span></div>
+        <div class="s-body"><div class="s-text"><h4>Sensus Therapy</h4><p>A calmer, more connected you is possible.</p><b>Explore therapy</b></div>
+        <div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1630224049701-c1e2c7c671c0?auto=format&amp;fit=crop&amp;w=500&amp;q=70')"></div></div>
+      </div></div></div>
+      <div class="tablet t2"><div class="in"><div class="screen">
+        <div class="s-nav"><i></i><span>HOME &nbsp; ABOUT &nbsp; SERVICES</span></div>
+        <div class="s-body"><div class="s-text"><h4>Susan Dunne Therapy</h4><p>Compassionate support for a more authentic you.</p></div>
+        <div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1763303866644-f964051c86be?auto=format&amp;fit=crop&amp;w=500&amp;q=70')"></div></div>
+      </div></div></div>
+      <div class="laptop l1">
+        <div class="lid"><div class="screen">
+          <div class="s-nav"><i></i><span>HOME &nbsp; ABOUT &nbsp; SERVICES &nbsp; RESOURCES &nbsp; CONTACT</span></div>
+          <div class="s-body"><div class="s-text"><span class="k">Counselling</span><h4>Jacquie Elliott Counselling</h4><p>A safe space to be heard, understood and supported.</p><b class="t">Book a session</b></div>
+          <div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1657040899606-b22f17a6afd5?auto=format&amp;fit=crop&amp;w=600&amp;q=70')"></div></div>
+        </div></div>
+        <div class="base"></div>
+      </div>
+      <div class="mug">Good<br>Therapy<br>Bright<br>Lives</div>
+      <div class="books"><div>A CALMER MIND</div><div>A BRIGHTER YOU</div><div>A KINDER WORLD</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="testi" id="testimonials">
+  <div class="wrap">
+    <div class="testi-head">
+      <div><span class="eyebrow">Kind words</span><h2>Trusted by therapists</h2></div>
+      <p>I’m so grateful to work with such brilliant therapists.<br>Here’s what a few of them have to say about their experience.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <q>Tadhg created a beautiful, professional website for my counselling practice. He was easy to work with, responsive to feedback, and delivered exactly what I was hoping for. Highly recommend.</q>
+        <div class="who"><strong>Jacquie Elliott</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>Tadhg has an insightful grasp of how I work as a therapist and what I needed on my page. Inviting, subtle, and simple to navigate. An absolute pleasure to work with.</q>
+        <div class="who"><strong>Sophie Bellamy</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>Tadhg created a beautiful website for my practice. He was kind, patient, and dedicated to getting every detail right. The finished site reflects my work and values perfectly.</q>
+        <div class="who"><strong>Susan Dunne</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>I’m absolutely delighted with the website Tadhg built. Quick to respond, simple and stress-free, and the finished site looks so professional. Highly recommend.</q>
+        <div class="who"><strong>Kirsty Kirkwood</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>Tadhg was great to work with, his patience, efficiency and professionalism were very much appreciated.</q>
+        <div class="who"><strong>Louise Fallon</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>Tadhg offered a service within my budget and provided exactly what I was looking for. He was quick in delivery and always on call to answer queries during and after the build. I’m very happy with the end result and would recommend him.</q>
+        <div class="who"><strong>Justin Cullen</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>Tadhg created my website and exceeded every expectation. He brought fresh ideas, listened carefully to what my clinic needed, and delivered a fast, mobile-friendly site on schedule. Any business looking for a talented, dedicated web builder would be lucky to work with Tadhg.</q>
+        <div class="who"><strong>Gráinne</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card">
+        <q>I am so delighted with the professional website Tadhg created for me. He was so easy to work with, very responsive with great patience, understanding, and intuition on what I needed. I had been thinking about getting a website for months and Tadhg really guided me through the process and made it so easy. I highly recommend him!</q>
+        <div class="who"><strong>Karen Connolly</strong><div class="stars">★★★★★</div></div>
+      </article>
+      <article class="card pending">
+        <q>Waiting for testimonial</q>
+        <div class="who"><strong>Nora Tiernan</strong></div>
+      </article>
+      <article class="card">
+        <q>I wholeheartedly recommend Tadhg to set up a website for you or your business. I’m really happy with the design, feel and functionality of mine. I have very little tech knowledge. Tadhg accepted and understood this. He was personally available to answer any question, which can be a rarity in today’s world when one’s questions are often sent to AI chatbots. Tadhg gives simple, clear answers and easy to follow instructions. I’m very impressed with his knowledge, efficiency and patience.</q>
+        <div class="who"><strong>Rory O’Connor</strong><div class="stars">★★★★★</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <div><span class="eyebrow">Featured work</span><h2>Recent websites for therapists</h2></div>
+      <a href="https://therapistswebsites.com/#work" id="viewall">View all work &nbsp;→</a>
+    </div>
+    <div class="marquee js"><div class="work-grid loop">
+      <a href="https://acorn-counselling.ie/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1602557089158-f91c696af5fd?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Acorn Counselling<small>Counselling</small></div>
+        </div>
+        <div class="w-name">Acorn Counselling</div><div class="w-link">acorn-counselling.ie &nbsp;→</div>
+      </a>
+      <a href="https://jacquielliottcounselling.ie/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1554246247-6993b606e8b9?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Jacquie Elliott Counselling</h4><p>A safe space to be heard, understood and supported.</p><b class="t">Book a session</b></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1657040899606-b22f17a6afd5?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Jacquie Elliott Counselling</div><div class="w-link">jacquielliottcounselling.ie &nbsp;→</div>
+      </a>
+      <a href="https://sensustherapy.com/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1560204717-850e441065fd?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Sensus Therapy</h4><p>A calmer, more connected you is possible.</p><b>Explore therapy</b></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1630224049701-c1e2c7c671c0?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Sensus Therapy</div><div class="w-link">Sensustherapy.com &nbsp;→</div>
+      </a>
+      <a href="https://roryoconnorcounsellingandpsychotherapy.ie/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1617173944883-6ffbd35d584d?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Rory O’Connor<small>Counselling &amp; Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Rory O’Connor</div><div class="w-link">roryoconnorcounsellingandpsychotherapy.ie &nbsp;→</div>
+      </a>
+      <a href="https://kirstykirkwood.com/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1761994266647-ca4638b16774?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Find a kinder way forward</h4><b>Get in touch</b></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1792522274171-b469b03128b7?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Kirsty Kirkwood</div><div class="w-link">kirstykirkwood.com &nbsp;→</div>
+      </a>
+      <a href="https://susandunnetherapy.ie/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1602557089158-f91c696af5fd?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Susan Dunne Therapy</h4><p>Compassionate support for a more authentic you.</p></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1763303866644-f964051c86be?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Susan Dunne Therapy</div><div class="w-link">susandunnetherapy.ie &nbsp;→</div>
+      </a>
+      <a href="https://noratiernan.com/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1571977796766-578d484a6c25?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Nora Tiernan</div>
+        </div>
+        <div class="w-name">Nora Tiernan</div><div class="w-link">noratiernan.com &nbsp;→</div>
+      </a>
+      <a href="https://louisefallonpsychotherapy.ie/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1687021156909-74a333ed25fc?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Louise Fallon<small>Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Louise Fallon</div><div class="w-link">louisefallonpsychotherapy.ie &nbsp;→</div>
+      </a>
+      <a href="https://comhracounsellingpsychotherapy.ie/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1763303867325-d018155c56c9?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Justin Cullen<small>Counselling &amp; Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Justin Cullen</div><div class="w-link">comhracounsellingpsychotherapy.ie &nbsp;→</div>
+      </a>
+      <a href="https://karenconnollytherapy.com/" target="_blank" rel="noopener">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1688019983766-216c6a06fe0d?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Karen Connolly Therapy<small>Counselling &amp; Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Karen Connolly Therapy</div><div class="w-link">karenconnollytherapy.com &nbsp;→</div>
+      </a>
+    <a href="https://acorn-counselling.ie/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1602557089158-f91c696af5fd?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Acorn Counselling<small>Counselling</small></div>
+        </div>
+        <div class="w-name">Acorn Counselling</div><div class="w-link">acorn-counselling.ie &nbsp;→</div>
+      </a><a href="https://jacquielliottcounselling.ie/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1554246247-6993b606e8b9?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Jacquie Elliott Counselling</h4><p>A safe space to be heard, understood and supported.</p><b class="t">Book a session</b></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1657040899606-b22f17a6afd5?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Jacquie Elliott Counselling</div><div class="w-link">jacquielliottcounselling.ie &nbsp;→</div>
+      </a><a href="https://sensustherapy.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1560204717-850e441065fd?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Sensus Therapy</h4><p>A calmer, more connected you is possible.</p><b>Explore therapy</b></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1630224049701-c1e2c7c671c0?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Sensus Therapy</div><div class="w-link">Sensustherapy.com &nbsp;→</div>
+      </a><a href="https://roryoconnorcounsellingandpsychotherapy.ie/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1617173944883-6ffbd35d584d?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Rory O’Connor<small>Counselling &amp; Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Rory O’Connor</div><div class="w-link">roryoconnorcounsellingandpsychotherapy.ie &nbsp;→</div>
+      </a><a href="https://kirstykirkwood.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1761994266647-ca4638b16774?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Find a kinder way forward</h4><b>Get in touch</b></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1792522274171-b469b03128b7?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Kirsty Kirkwood</div><div class="w-link">kirstykirkwood.com &nbsp;→</div>
+      </a><a href="https://susandunnetherapy.ie/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1602557089158-f91c696af5fd?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="w-lap"><div class="lid"><div class="screen"><div class="s-nav"><i></i></div><div class="s-body"><div class="s-text"><h4>Susan Dunne Therapy</h4><p>Compassionate support for a more authentic you.</p></div><div class="s-img" style="background-image:url('https://images.unsplash.com/photo-1763303866644-f964051c86be?auto=format&amp;fit=crop&amp;w=400&amp;q=70')"></div></div></div></div><div class="base"></div></div>
+        </div>
+        <div class="w-name">Susan Dunne Therapy</div><div class="w-link">susandunnetherapy.ie &nbsp;→</div>
+      </a><a href="https://noratiernan.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1571977796766-578d484a6c25?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Nora Tiernan</div>
+        </div>
+        <div class="w-name">Nora Tiernan</div><div class="w-link">noratiernan.com &nbsp;→</div>
+      </a><a href="https://louisefallonpsychotherapy.ie/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1687021156909-74a333ed25fc?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Louise Fallon<small>Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Louise Fallon</div><div class="w-link">louisefallonpsychotherapy.ie &nbsp;→</div>
+      </a><a href="https://comhracounsellingpsychotherapy.ie/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1763303867325-d018155c56c9?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Justin Cullen<small>Counselling &amp; Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Justin Cullen</div><div class="w-link">comhracounsellingpsychotherapy.ie &nbsp;→</div>
+      </a><a href="https://karenconnollytherapy.com/" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1" class="clone">
+        <div class="w-pic" style="background-image:url('https://images.unsplash.com/photo-1688019983766-216c6a06fe0d?auto=format&amp;fit=crop&amp;w=600&amp;q=70')">
+          <div class="soon">Karen Connolly Therapy<small>Counselling &amp; Psychotherapy</small></div>
+        </div>
+        <div class="w-name">Karen Connolly Therapy</div><div class="w-link">karenconnollytherapy.com &nbsp;→</div>
+      </a></div></div>
+  </div>
+</section>
+
+<section class="approach" id="process">
+  <div class="wrap">
+    <div class="intro">
+      <span class="eyebrow">A thoughtful approach</span>
+      <h2>Design that helps therapists feel trusted</h2>
+      <p>Your website is often the first impression people get of your work. I create calm, modern, and thoughtful websites that help you connect with the right clients — and feel confident showing up online.</p>
+    </div>
+    <div class="feat">
+      <figure><div class="ph a" style="background-image:url('https://images.unsplash.com/photo-1630224049701-c1e2c7c671c0?auto=format&amp;fit=crop&amp;w=500&amp;q=75')"></div><h3>Warm, authentic design</h3><p>Calm, modern websites that reflect your values and create an immediate sense of trust.</p></figure>
+      <figure><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1591040802350-fac9192537bd?auto=format&amp;fit=crop&amp;w=500&amp;q=75')"><div class="uicard"><i></i><i></i><i style="width:70%"></i></div></div><h3>Easy navigation</h3><p>Clear, simple layouts so potential clients can easily find the information they need.</p></figure>
+      <figure><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1662864276333-72e322c9c57e?auto=format&amp;fit=crop&amp;w=500&amp;q=75')"><div class="phone"><i></i></div></div><h3>Mobile-friendly</h3><p>Your website will look beautiful and work perfectly on all devices — phones, tablets and desktops.</p></figure>
+      <figure><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1551151669-daada1d9ab3f?auto=format&amp;fit=crop&amp;w=500&amp;q=75')"></div><h3>Personal service</h3><p>You’ll work with me directly — no big agency, no jargon. Just a friendly, one-to-one experience.</p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="grid">
+    <div class="p-left" style="background-image:url('https://images.unsplash.com/photo-1571977796766-578d484a6c25?auto=format&amp;fit=crop&amp;w=800&amp;q=75')"><span class="script">Good<br>websites for<br>a kinder world ♡</span></div>
+    <div class="p-mid">
+      <span class="eyebrow">Clear pricing</span>
+      <h2>Reasonable cost, payment plans available</h2>
+      <p>A beautiful, professional website for your therapy practice — at a straightforward price. No hidden fees, no stress.</p>
+      <ul class="checks">
+        <li>Custom homepage design</li>
+        <li>Mobile-friendly and responsive</li>
+        <li>Contact section (with your preferred options)</li>
+        <li>Launch support and guidance</li>
+        <li>Optional future edits if needed</li>
+      </ul>
+      <div class="p-cta"><a class="btn btn-salmon btn-sm" href="mailto:tadhgodonnellweb@gmail.com">Start your website &nbsp;→</a></div>
+    </div>
+    <div class="p-right" style="background-image:url('https://images.unsplash.com/photo-1617173944883-6ffbd35d584d?auto=format&amp;fit=crop&amp;w=800&amp;q=75')"><span class="script" style="color:#5b6b52;text-shadow:none">A calmer,<br>brighter,<br>kinder<br>online world ♡</span></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="grid wrap" style="max-width:none;padding:0">
+    <div class="portrait">
+      <img src="https://therapistswebsites.com/tadhg.jpg" alt="Tadhg, independent web designer">
+      <div class="ph-initial" aria-hidden="true">T</div>
+    </div>
+    <div>
+      <span class="eyebrow">Meet the designer</span>
+      <h2>Hi, I’m Tadhg</h2>
+      <p>I’m an independent web designer who builds websites specifically for therapists, counsellors and psychotherapists. I love helping therapists bring their work online in a way that feels authentic, professional and true to who they are.</p>
+    </div>
+    <div>
+      <p>I understand the unique needs of therapy practices, and I bring a thoughtful, creative approach to every project. You’ll work with me directly from start to finish, and I’ll be here to support you even after your site is live.</p>
+      <span class="sign">Tadhg</span>
+    </div>
+    <div class="frame">Good<br>People<br>Bright<br>Futures<br>♡</div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="grid">
+    <div class="cta-l" style="background-image:url('https://images.unsplash.com/photo-1761994266647-ca4638b16774?auto=format&amp;fit=crop&amp;w=700&amp;q=75')"></div>
+    <div class="cta-m">
+      <span class="eyebrow">Let’s work together</span>
+      <h2>Let’s build your website</h2>
+      <p>A thoughtful, professional website for your therapy practice — so you can connect with the right clients and make a bigger impact with your work.</p>
+      <a class="btn btn-salmon btn-sm" href="mailto:tadhgodonnellweb@gmail.com">Get started today &nbsp;→</a>
+    </div>
+    <div class="cta-r" style="background-image:url('https://images.unsplash.com/photo-1688019983766-216c6a06fe0d?auto=format&amp;fit=crop&amp;w=700&amp;q=75')"><div class="list">✓ More good people<br>✓ Brighter futures<br>✓ A kinder world ♡</div></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="mailto:tadhgodonnellweb@gmail.com">tadhgodonnellweb@gmail.com</a> &nbsp;·&nbsp; Therapists Websites
+</footer>
+<script>
+(function(){
+  var m=document.querySelector('.marquee'),g=m.querySelector('.work-grid'),b=document.getElementById('viewall');
+  Array.prototype.slice.call(g.children).forEach(function(a){
+    var c=a.cloneNode(true);c.setAttribute('aria-hidden','true');c.setAttribute('tabindex','-1');c.classList.add('clone');g.appendChild(c);
+  });
+  m.classList.add('js');g.classList.add('loop');
+  b.addEventListener('click',function(e){
+    e.preventDefault();
+    var all=m.classList.toggle('all');
+    b.innerHTML=all?'← Back to scrolling':'View all work &nbsp;→';
+  });
+})();
+</script>
+
+
+</body></html>

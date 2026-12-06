@@ -1,3 +1,21 @@
+# Tadhg O'Donnell: web design business
+
+Start with **`PLAN.md`**. Then:
+
+| folder | what |
+|---|---|
+| `niches/existing-clients/` | Monthly care plans for your current clients (fastest money) |
+| `niches/nursing-homes/` | Main new niche: 31 audited leads, report, email and WhatsApp scripts |
+| `niches/therapists/` | Therapist niche notes; the `iacp_leads/` tool below belongs here |
+| `niches/other-niches/` | Verdicts on dentists, solicitors, funeral directors and more |
+| `lessons/` | Short SEO and GEO lessons using your own site |
+| `my-site/` | therapistswebsites.com: reference copy, fixes, safe deploy steps |
+| `TOOLS.md` | Which tools are connected |
+
+The rest of this file documents the `iacp_leads` therapist lead tool.
+
+---
+
 # iacp-leads
 
 Tools for selling websites to Irish counsellors and psychotherapists. Three
