@@ -14,8 +14,4 @@ sender.json
 !niches/**/*.csv
 !niches/**/outreach/
 
-# private sales data: keep out of the public repo
-niches/**/leads.csv
-niches/**/audit-report.md
-niches/**/outreach/
-niches/**/leads-data.json
+niches/**/__pycache__/
