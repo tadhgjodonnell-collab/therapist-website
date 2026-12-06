@@ -1,6 +1,6 @@
 # First email to nursing homes
 
-Status: **drafts, nothing sent.** Say "yes" to a draft and I send that one through Resend. Replies (and the "Reply to Tadhg" button) go to tadhgodonnellweb@gmail.com. Sending address to be confirmed (suggested: tadhg@websiteconsulting.ie). HTML previews are in `outreach/html/`.
+Status: **drafts, nothing sent.** Say "yes" to a draft and I send that one through Resend. Replies go to tadhgodonnellweb@gmail.com. Above the sign off, each email has a plain line: "Just reply to this email, or write to me at tadhgodonnellweb@gmail.com." (no button). Sending address to be confirmed (suggested: tadhg@websiteconsulting.ie). HTML previews are in `outreach/html/`.
 
 Rules built in: no prices, no dashes, says where I found their details, easy opt out, one real problem from their site, no claims about rankings.
 
