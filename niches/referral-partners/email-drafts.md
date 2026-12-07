@@ -1,6 +1,6 @@
 # Referral partner emails
 
-Status: **drafts, nothing sent.** Say "yes" to a draft and it goes out through Resend, with replies to tadhgodonnellweb@gmail.com.
+Status: **11 sent on 7 Dec 2026** from tadhg@therapistswebsites.com, replies to tadhgodonnellweb@gmail.com. Held back: Lalor (confirm email), City Counselling (Szilvia link), D9 (sole trader). Resend IDs are in partners.csv.
 
 Rules built in:
 - warm and plain

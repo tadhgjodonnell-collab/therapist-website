@@ -1,19 +1,19 @@
-type,name,area,email,phone,source of email,previous contact,notes,status
-Accountant,FHM Accountants,Bray,info@fhm.ie,01 286 9977,fhmaccountants.ie contact page (Facebook also lists dave@fhm.ie),None found,Local; same building as Haven Counselling. Call in or phone first.,To contact
-Accountant,Lalor and Company,Dublin and Wicklow,info@laloraccountants.ie,0404 68126,Business directory (whatswhat.global); their own site only has a form,None found,Confirm address by phone or use the form on laloraccountants.ie/contact,To contact
-Accountant,First Accounts,Maynooth (online),info@firstaccounts.ie,01 910 1150,firstaccounts.ie,None found,Wrote a guide for therapists,To contact
-Accountant,TAS Consulting,Dublin 10,moh@tasconsulting.ie,085 147 7625,tasconsulting.ie/contact,None found,Names therapists on their medical page,To contact
-Accountant,Taxlink Accountants,Dublin,info@taxlink.ie,01 211 8400,taxlinkaccountants.ie,None found,500+ healthcare clients,To contact
-Accountant,TRA Professional,Dublin 1,darena@tra-professional.ie,01 894 4594,tra-professional.ie,None found,Medical services accounting,To contact
-Accountant,KPG Accounting,Dublin,info@kpgaccounting.ie,01 539 2722,kpgaccounting.ie,None found,Allied health professionals,To contact
-Accountant,HRA Accountants,Dublin 24,(no email published),089 989 3240,hraaccountant.ie/contact (form only),None found,Phone or website form,To contact
-Room rental,The Healing Rooms Greystones,Greystones,(no email published),086 809 9248,Facebook page,None found,Local; phone or call in at Mill Road,To contact
-Room rental,Talk Therapy Room Bray,Bray,(no email published),,TherapyRooms.com listing,None found,Only reachable through the Enquire button on the TherapyRooms listing,To contact
-Room rental,Oscailt,Dublin 4,info@oscailt.com,01 660 3872,Psychotherapy Council listing,None found,,To contact
-Room rental,City Counselling & Psychotherapy Centre,Dublin 2,info@citytherapy.ie,01 906 5778,citytherapy.ie/contact,CAUTION: a therapist at this centre (szilvia.citytherapy@gmail.com) is in your outreach list as Sent,Different address but same centre; mention you are writing to the centre about room renters. Your call.,Check with Tadhg
-Room rental,Genesis Psychotherapy & Family Therapy,Dublin 15,office@genesistherapy.ie,01 820 2764,genesistherapy.ie,None found,Community charity (CLG); also a centre (opportunity 5),To contact
-Room rental,Beacon of Light Counselling Centre,Dublin,office@beaconoflight.ie,,beaconoflight.ie/rooms-to-rent,None found,Rooms page last updated 2017; check they still rent rooms,To contact
-Room rental,Turning Point Institute,Dublin 2,admin@turningpoint.ie,01 280 1603,turningpoint.ie,None found,Also a training institute (opportunity 7: student talk),To contact
-Room rental,D9 Therapy and Wellness,Dublin 9,d9therapy@gmail.com,086 013 1764,d9therapy.ie,None found,Gmail address: may be a sole trader. Phone first.,To contact
-Room rental,The Healing House,Dublin 7,info@thehealinghouse.ie,01 830 6413,thehealinghouse.ie,None found,,To contact
-Room rental,Sandyford Wellness,Dublin 18,(not found),,sandyfordwellness.com (contact page broken),None found,Find on Google Maps,To contact
+type,name,area,email,phone,source of email,previous contact,notes,status,resend id
+Accountant,FHM Accountants,Bray,info@fhm.ie,01 286 9977,fhmaccountants.ie contact page (Facebook also lists dave@fhm.ie),None found,Local; same building as Haven Counselling. Call in or phone first.,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e0-9bc2-7e14-9806-0683c639d7f1
+Accountant,Lalor and Company,Dublin and Wicklow,info@laloraccountants.ie,0404 68126,Business directory (whatswhat.global); their own site only has a form,None found,Confirm address by phone or use the form on laloraccountants.ie/contact,To contact,
+Accountant,First Accounts,Maynooth (online),info@firstaccounts.ie,01 910 1150,firstaccounts.ie,None found,Wrote a guide for therapists,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e2-59a5-79d3-97d8-007bbe496311
+Accountant,TAS Consulting,Dublin 10,moh@tasconsulting.ie,085 147 7625,tasconsulting.ie/contact,None found,Names therapists on their medical page,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e2-74c0-7db3-9ade-abffab626e7c
+Accountant,Taxlink Accountants,Dublin,info@taxlink.ie,01 211 8400,taxlinkaccountants.ie,None found,500+ healthcare clients,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e2-8282-74e5-8d19-bdad9601f190
+Accountant,TRA Professional,Dublin 1,darena@tra-professional.ie,01 894 4594,tra-professional.ie,None found,Medical services accounting,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e2-d667-7db5-8569-9d40b76d9ccc
+Accountant,KPG Accounting,Dublin,info@kpgaccounting.ie,01 539 2722,kpgaccounting.ie,None found,Allied health professionals,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e2-df08-7373-93fb-f2d2a827ae4a
+Accountant,HRA Accountants,Dublin 24,(no email published),089 989 3240,hraaccountant.ie/contact (form only),None found,Phone or website form,To contact,
+Room rental,The Healing Rooms Greystones,Greystones,(no email published),086 809 9248,Facebook page,None found,Local; phone or call in at Mill Road,To contact,
+Room rental,Talk Therapy Room Bray,Bray,(no email published),,TherapyRooms.com listing,None found,Only reachable through the Enquire button on the TherapyRooms listing,To contact,
+Room rental,Oscailt,Dublin 4,info@oscailt.com,01 660 3872,Psychotherapy Council listing,None found,,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e3-0b52-7919-9b3b-5876f60f873c
+Room rental,City Counselling & Psychotherapy Centre,Dublin 2,info@citytherapy.ie,01 906 5778,citytherapy.ie/contact,CAUTION: a therapist at this centre (szilvia.citytherapy@gmail.com) is in your outreach list as Sent,Different address but same centre; mention you are writing to the centre about room renters. Your call.,Check with Tadhg,
+Room rental,Genesis Psychotherapy & Family Therapy,Dublin 15,office@genesistherapy.ie,01 820 2764,genesistherapy.ie,None found,Community charity (CLG); also a centre (opportunity 5),Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e3-2a08-734d-a6a4-0c50572828b2
+Room rental,Beacon of Light Counselling Centre,Dublin,office@beaconoflight.ie,,beaconoflight.ie/rooms-to-rent,None found,Rooms page last updated 2017; check they still rent rooms,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e3-61f2-7d3e-b937-91f136a7c5c8
+Room rental,Turning Point Institute,Dublin 2,admin@turningpoint.ie,01 280 1603,turningpoint.ie,None found,Also a training institute (opportunity 7: student talk),Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e3-d0d7-7721-8ef8-d8a48c8c4277
+Room rental,D9 Therapy and Wellness,Dublin 9,d9therapy@gmail.com,086 013 1764,d9therapy.ie,None found,Gmail address: may be a sole trader. Phone first.,To contact,
+Room rental,The Healing House,Dublin 7,info@thehealinghouse.ie,01 830 6413,thehealinghouse.ie,None found,,Emailed 7 Dec 2026 from tadhg@therapistswebsites.com. Phone in 3 days if no reply,01a251e3-da07-7774-94b7-0994d56bd35f
+Room rental,Sandyford Wellness,Dublin 18,(not found),,sandyfordwellness.com (contact page broken),None found,Find on Google Maps,To contact,
