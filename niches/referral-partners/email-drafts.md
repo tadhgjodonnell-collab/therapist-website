@@ -5,7 +5,7 @@ Status: **drafts, nothing sent.** Say "yes" to a draft and it goes out through R
 Rules built in:
 - warm and plain
 - no dashes
-- no website price (the €50 off and the €75 thank you are the referral offer, not the price)
+- no website price (the €100 thank you is the referral offer, not the price)
 - says where I found their details
 - easy opt out
 - ends with one easy question that is quick to answer
@@ -28,7 +28,7 @@ Each email uses the same middle and end. Only the opening line changes.
 >
 > I am writing because a lot of therapists start out in private practice without a website, or with one they are a bit embarrassed by, and their accountant is often one of the first people they talk to about the business side of things.
 >
-> So here is what I would like to offer. If one of your clients mentions they need a website and you pass on my name, they get €50 off, and I send you €75 as a thank you once their site is finished. If you would rather not take anything, I am happy to give the whole saving to your client instead. There is nothing to sign and no obligation either way.
+> So here is what I would like to offer. If one of your clients mentions they need a website and you pass on my name, I will send you €100 as a thank you for every client who goes ahead with a site. There is nothing to sign and no obligation either way.
 >
 > The sites are simple, look professional, work well on a phone, and are made at a reasonable price for someone just setting up.
 >
@@ -69,7 +69,7 @@ Each email uses the same middle and end. Only the opening line changes.
 >
 > Lots of therapists who rent rooms are building up their own private practice, and a clear website is often the thing that helps new clients find them and feel at ease before they book.
 >
-> So here is what I would like to offer. If any therapist using your rooms would like a website and you pass on my name, they get €50 off, and I send you €75 as a thank you once their site is finished. If you would rather not take anything, I am happy to give the whole saving to the therapist instead. There is nothing to sign and no obligation either way. I could also send you a short note to pin up or pass around, if that would be easier.
+> So here is what I would like to offer. If any therapist using your rooms would like a website and you pass on my name, I will send you €100 as a thank you for every therapist who goes ahead with a site. There is nothing to sign and no obligation either way. I could also send you a short note to pin up or pass around, if that would be easier.
 >
 > The sites are simple, look professional, work well on a phone, and are made at a reasonable price for someone building up a practice.
 >
