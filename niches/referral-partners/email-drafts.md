@@ -95,3 +95,49 @@ Each email uses the same middle and end. Only the opening line changes.
 | R5 | Turning Point Institute | admin@turningpoint.ie | I came across Turning Point while looking at therapy rooms and training centres in Dublin. | your website |
 | R6 | D9 Therapy and Wellness | d9therapy@gmail.com | I came across D9 Therapy while looking at therapy rooms on the northside of Dublin. | your website. **Hold: gmail address, may be a sole trader. Phone first.** |
 | R7 | The Healing House | info@thehealinghouse.ie | I came across The Healing House while looking at therapy rooms in Dublin 7. | your website |
+
+---
+
+## Follow ups (only to anyone who has not replied)
+
+Sent at 10am Dublin time to the 10 who received the first email (not TRA, which bounced). Anyone who replies is blocked from these automatically by the daily reply guard.
+
+### Follow up 1: Thursday 11 Dec (day 4)
+
+**Subject:** Re: [original subject]
+
+Accountants:
+
+> Hi there,
+>
+> Just floating this back to the top of your inbox in case it got buried.
+>
+> In short, if any of your therapist clients need a website and you pass on my name, I send you €100 for every one who goes ahead. Nothing to sign and no obligation.
+>
+> Would it be useful if I sent you a short note you could forward to a client if it ever comes up?
+>
+> Many thanks,
+> Tadhg O'Donnell
+> therapistswebsites.com
+> 089 943 6158
+>
+> If you would rather not hear from me again, just reply "no thanks" and I will not contact you again.
+
+Room rentals: the same, except the middle reads "if any therapist using your rooms needs a website and you pass on my name, I send you €100 for every one who goes ahead", and the question reads "Would it be useful if I sent you a short note you could pin up or pass around?"
+
+### Follow up 2: Tuesday 16 Dec (day 9, the last one)
+
+**Subject:** Re: [original subject]
+
+> Hi there,
+>
+> I will leave it here so I am not filling up your inbox. If a [client / therapist] ever mentions needing a website, my details are below and the €100 thank you stands any time.
+>
+> Is there someone else there it would make more sense for me to talk to about this?
+>
+> Many thanks,
+> Tadhg O'Donnell
+> therapistswebsites.com
+> 089 943 6158
+>
+> If you would rather not hear from me again, just reply "no thanks" and I will not contact you again.
