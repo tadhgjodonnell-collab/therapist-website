@@ -24,7 +24,7 @@ Each email uses the same middle and end. Only the opening line changes.
 >
 > [PERSONAL OPENING, see below]
 >
-> My name is Tadhg O'Donnell and I build websites for counsellors and psychotherapists here in Ireland. So far I have built sites for nine therapists, and you can read what they said about it at therapistswebsites.com.
+> My name is Tadhg O'Donnell and I build websites for counsellors and psychotherapists here in Ireland. You can see my work and read what my clients say at therapistswebsites.com.
 >
 > I am writing because a lot of therapists start out in private practice without a website, or with one they are a bit embarrassed by, and their accountant is often one of the first people they talk to about the business side of things.
 >
@@ -65,7 +65,7 @@ Each email uses the same middle and end. Only the opening line changes.
 >
 > [PERSONAL OPENING, see below]
 >
-> My name is Tadhg O'Donnell and I build websites for counsellors and psychotherapists here in Ireland. So far I have built sites for nine therapists, and you can read what they said about it at therapistswebsites.com.
+> My name is Tadhg O'Donnell and I build websites for counsellors and psychotherapists here in Ireland. You can see my work and read what my clients say at therapistswebsites.com.
 >
 > Lots of therapists who rent rooms are building up their own private practice, and a clear website is often the thing that helps new clients find them and feel at ease before they book.
 >
