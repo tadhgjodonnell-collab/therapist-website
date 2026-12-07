@@ -11,3 +11,7 @@ The partner gets €100 for every client they send who buys a website. The perso
 * Supervisors: find them by asking your 9 clients who their supervisor is.
 * Never email anyone already contacted. Check Gmail, Resend history and the suppression list first.
 * No price in the first message: "at a reasonable price".
+
+## Follow ups scheduled (7 Dec 2026)
+* Follow up 1: Thu 11 Dec 10:00, Follow up 2: Tue 16 Dec 10:00, to the 10 delivered partners (not TRA, bounced). Sent from tadhg@therapistswebsites.com as replies in the same thread. Resend tags: referral_partners_fu1 / referral_partners_fu2.
+* Anyone who replies is suppressed by STEP 0 of the daily 08:51 task. Step c2 also blocks the company inbox if someone replies from their own address at the same company, and sends a push notification.
