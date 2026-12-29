@@ -107,12 +107,15 @@
     });
   });
 
-  // recovery stories: only one open at a time within each group
+  // recovery stories: only one open at a time within each group, and keep the opened one in view
   Array.prototype.slice.call(document.querySelectorAll('.stories')).forEach(function(group){
     var items=Array.prototype.slice.call(group.querySelectorAll('details'));
     items.forEach(function(d){
       d.addEventListener('toggle',function(){
-        if(d.open){ items.forEach(function(o){ if(o!==d) o.open=false; }); }
+        if(d.open){
+          items.forEach(function(o){ if(o!==d) o.open=false; });
+          setTimeout(function(){ try{ d.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){} }, 70);
+        }
       });
     });
   });

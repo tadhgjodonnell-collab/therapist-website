@@ -156,11 +156,16 @@ header.site .bar{display:flex;align-items:center;gap:16px;min-height:64px}
 .photo h1,.photo h2{color:var(--on-image)}
 .hero{min-height:min(74vh,660px);display:flex;align-items:center}
 .hero h1{max-width:18ch}.hero .lede{max-width:48ch}
+.eyebrow-lg{font-size:1rem;letter-spacing:.2em;font-weight:700}
+@media (max-width:620px){.eyebrow-lg{font-size:.85rem}}
 /* homepage: full-bleed hero with the menu sitting on top of the photo */
 .p-home .rule{display:none}
 .p-home header.site{position:fixed;left:0;right:0;top:0;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .3s}
 .p-home header.site.scrolled,.p-home header.site.open{background:var(--header);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-.p-home header.site:not(.scrolled):not(.open) .brand .logo{filter:brightness(0) invert(1);background:none;padding:0}
+/* on the transparent hero, show a clean white wordmark instead of the white-filtered logo */
+.brand-word{display:none;font-family:"Spectral",Georgia,serif;font-weight:500;font-size:1.5rem;letter-spacing:.01em;color:#fff;line-height:1}
+.p-home header.site:not(.scrolled):not(.open) .brand .logo{display:none}
+.p-home header.site:not(.scrolled):not(.open) .brand-word{display:block}
 .p-home header.site:not(.scrolled):not(.open) .burger{color:#fff}
 @media (min-width:901px){
   .p-home header.site:not(.scrolled) .nav>a,
@@ -330,7 +335,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline;text-unde
 /* recovery stories: click to open (accordion) */
 .story-cat{font-size:1.2rem;margin:30px 0 0}
 .stories{display:grid;gap:12px;margin-top:14px}
-.stories details{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stories details{background:var(--bg-2);border:1px solid var(--line);border-radius:14px;overflow:hidden;scroll-margin-top:90px}
 .stories summary{list-style:none;cursor:pointer;padding:16px 20px;font-family:"Spectral",Georgia,serif;font-size:1.12rem;color:var(--text);display:flex;align-items:center;justify-content:space-between;gap:14px;transition:background .18s}
 .stories summary::-webkit-details-marker{display:none}
 .stories summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(45deg);transition:transform .2s;flex:none;margin-right:3px}
