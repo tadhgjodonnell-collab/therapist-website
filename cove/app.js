@@ -145,14 +145,14 @@
       var endpoint=form.getAttribute('data-endpoint')||'';
       if(!endpoint){
         status.className='formstatus info show';
-        status.textContent='This form is not connected to an inbox yet. For now please call or text 089 403 6150, and the online enquiry form will be live when the site goes online.';
+        status.textContent='This form is not connected to an inbox yet. For now please call or text +353 (89) 4036150, and the online enquiry form will be live when the site goes online.';
         return;
       }
       status.className='formstatus info show';status.textContent='Sending...';
       fetch(endpoint,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(form)}).then(function(r){
         if(r.ok){form.reset();status.className='formstatus ok show';status.textContent='Thank you. Your message has been sent, and I will come back to you as soon as I can.';}
-        else{status.className='formstatus info show';status.textContent='Something went wrong sending that. Please call or text 089 403 6150 instead.';}
-      }).catch(function(){status.className='formstatus info show';status.textContent='Something went wrong sending that. Please call or text 089 403 6150 instead.';});
+        else{status.className='formstatus info show';status.textContent='Something went wrong sending that. Please call or text +353 (89) 4036150 instead.';}
+      }).catch(function(){status.className='formstatus info show';status.textContent='Something went wrong sending that. Please call or text +353 (89) 4036150 instead.';});
     });
   }
 
